@@ -1,0 +1,25 @@
+# Strict whitelist .gitignore for Antigravity (~/.gemini)
+# Ignore all runtime data, sessions, credentials, caches, and binaries by default.
+/*
+
+# Keep ignore rules
+!.gitignore
+
+# Descend into config/ while ignoring unapproved files inside config/
+!config/
+config/*
+
+# Core personal rules, settings, hooks, MCP config, scripts, and skills
+!config/GEMINI.md
+!config/config.json
+!config/hooks.json
+!config/mcp_config.json
+!config/scripts/
+!config/skills/
+
+# Exclude transient bytecode / OS metadata inside whitelisted directories
+**/__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

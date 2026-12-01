@@ -1,0 +1,45 @@
+{
+  "plugins": {
+    "browse": {
+      "installedFrom": {
+        "id": "antigravity-plugins-partners/plugin/browse",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "0.3.0"
+      }
+    },
+    "swarm": {
+      "enabled": true
+    }
+  },
+  "sidecars": {
+    "agy-dart/dashboard": {
+      "projectId": "5e294a20-279c-4d09-a726-38765df526de",
+      "resolvedPermissions": {
+        "allowsUserInteractions": true
+      },
+      "schemaVersion": 1
+    },
+    "obsidian-prism/daemon": {
+      "projectId": "4188fc07-20dd-4952-819a-19638bdf0baf",
+      "schemaVersion": 1
+    },
+    "swarm/swarm_board": {
+      "projectId": "88003a51-6af2-4468-b9f1-af99ab0a03dc",
+      "resolvedPermissions": {},
+      "schemaVersion": 1
+    }
+  },
+  "userSettings": {
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_EAGER",
+    "contrast": "CONTRAST_LEVEL_DEFAULT",
+    "enableTerminalSandbox": false,
+    "nonWorkspaceFileAccessPolicy": "AGENT_SETTING_POLICY_ALLOW",
+    "orchestratorExecutorModel": "MODEL_UNSPECIFIED",
+    "orchestratorModel": "MODEL_UNSPECIFIED",
+    "permissionGrantsV2Migrated": true,
+    "permissionPreset": "AGENT_PERMISSION_PRESET_TURBO",
+    "remoteControlEnabled": true,
+    "remoteControlHostname": "laptop-k0ndrhku-ultima-corona",
+    "sandboxEnabledAtV2Migration": false
+  }
+}

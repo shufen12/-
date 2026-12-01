@@ -1,0 +1,10 @@
+{
+  "interactive-card-guard": {
+    "Stop": [
+      {
+        "command": "C:\\Users\\ShuFen\\.gemini\\antigravity\\bin\\node.exe C:\\Users\\ShuFen\\.gemini\\config\\scripts\\interactive-card-guard.mjs",
+        "timeout": 10
+      }
+    ]
+  }
+}
