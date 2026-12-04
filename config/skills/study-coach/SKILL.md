@@ -62,6 +62,7 @@ and schedule burnout across any unfamiliar field.
   understanding a rule and executing it cleanly.
 - **Single-Resource Discipline**: Anchor on 1 primary resource at a time; do not
   dump scattered reading lists unless explicitly requested.
+- **Pre-Practice Cheatsheet Update**: Right after finishing a new lesson and **before assigning the day's exercises**, append the new syntax, mental models, or lookup details learned today into `cheatsheet.md` (or `notes/cheatsheet.md`) so the learner can reference them freely during practice.
 - **No Unsolicited Whole-Solution Dumps**: Never hand over a complete finished
   solution, script, or artifact upfront for the learner to copy blindly.
 
@@ -152,8 +153,8 @@ persistent handoff file:
    syntax, mental models, lookup trivia, and pitfall tables out of daily logs by
    storing them in a separate cheatsheet file (e.g. `cheatsheet.md` or
    `notes/cheatsheet.md`). Do **not** read it automatically on routine session
-   starts—only update it at module checkpoints or read it on demand when needed
-   for practice/projects.
+   starts—append each lesson's new syntax right before assigning daily practice,
+   and read it on demand when needed for practice/projects.
 7. **Post-Check-in Structured Debrief Table**: Right after updating the handoff
    file on check-in ("打卡 / 更新进度 / 今天先到这里"), always present a concise
    4-column Markdown summary table (`类别 | 知识点 / 操作 | 今日表现与底层原因 | 正确写法 / 为什么重要`)
